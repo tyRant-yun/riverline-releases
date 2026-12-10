@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riverline｜Windows 德州扑克单挑 Solver 与离线研究工具</title>
+<meta name="description" content="Riverline 是 Windows x64 上的 HU NLHE 德州扑克单挑研究工具。设置双方范围和翻后下注树，查看策略、权益、EV，保存并重开研究。">
+<link rel="canonical" href="https://tyrant-yun.github.io/riverline-releases/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="Riverline">
+<meta property="og:title" content="Riverline · 德州扑克单挑 Solver">
+<meta property="og:description" content="用一棵真实河牌树，第一次跑通本地 HU 策略研究。">
+<meta property="og:url" content="https://tyrant-yun.github.io/riverline-releases/">
+<meta property="og:image" content="https://raw.githubusercontent.com/tyRant-yun/riverline-releases/main/assets/riverline-guided-river.png">
+<meta property="og:image:alt" content="Riverline 河牌研究结果：行动树、策略矩阵和具体组合 EV">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<header>
+<p class="mark">RIVERLINE / HU NLHE</p>
+<h1>在本机解算和研究德州扑克单挑</h1>
+<p class="lead">从一棵小河牌树开始：定义双方范围，加入一档下注，再沿行动线查看每手牌的策略频率和 EV。</p>
+<nav aria-label="快速导航"><a class="primary" href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/quick-start.md">开始第一份河牌研究</a><a href="https://github.com/tyRant-yun/riverline-releases/releases">查看下载状态</a><a lang="en" href="https://github.com/tyRant-yun/riverline-releases/blob/main/README.en.md">English guide</a></nav>
+<p class="status">Windows x64 · 本地 CPU · 公开下载尚未发布</p>
+</header>
+<figure><img src="https://raw.githubusercontent.com/tyRant-yun/riverline-releases/main/assets/riverline-guided-river.png" width="1280" height="720" alt="Riverline 河牌求解页面：左侧行动树、中间策略矩阵，右侧展示选中手牌的权益与行动 EV"><figcaption>合成河牌示例。比较 AA 和 QQ 的行动后，沿半池下注查看 IP 如何用 KK 应对。</figcaption></figure>
+<section aria-labelledby="examples"><h2 id="examples">Riverline 适合怎么用？</h2>
+<div class="cards">
+<article><h3>自定义翻后局面</h3><p>配置公共牌、范围、底池、有效后手和下注尺度；预检后在本机用 CPU 求解。</p></article>
+<article><h3>从矩阵查到具体手牌</h3><p>沿行动分支查看两方策略，区分范围权重、行动频率、权益和 EV，并保存研究。</p></article>
+<article><h3>用虚拟筹码练习</h3><p>完成一手 HU 练习，再把其中一个翻后局面带入研究。不需要第三方翻前范围。</p></article>
+</div></section>
+<section><h2>安装、支持和范围</h2><p>首版面向 HU 单挑研究，不是多人桌分析器或实时对局辅助。Windows 候选仍在公开发布准备阶段，下载地址和校验值以 Releases 为准。</p><p><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/windows-installation.md">Windows 安装、数据与排错</a> · <a href="https://github.com/tyRant-yun/riverline-releases/issues/new/choose">报告问题</a> · <a href="https://github.com/tyRant-yun/riverline-releases">GitHub 发布仓</a></p></section>
+</main>
+</body></html>
