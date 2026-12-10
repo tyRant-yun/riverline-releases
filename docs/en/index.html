@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riverline HU Solver | Offline Heads-Up Texas Hold’em Study for Windows</title>
+<meta name="description" content="Riverline HU Solver is an offline Windows workbench for heads-up no-limit Texas Hold’em. Solve custom postflop trees locally, explore combo-level strategy, equity and EV, and save your studies.">
+<link rel="canonical" href="https://tyrant-yun.github.io/riverline-releases/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://tyrant-yun.github.io/riverline-releases/">
+<link rel="alternate" hreflang="en" href="https://tyrant-yun.github.io/riverline-releases/en/">
+<link rel="alternate" hreflang="x-default" href="https://tyrant-yun.github.io/riverline-releases/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Riverline HU Solver">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:title" content="Riverline HU Solver | Offline Heads-Up Texas Hold’em Study for Windows">
+<meta property="og:description" content="Riverline HU Solver is an offline Windows workbench for heads-up no-limit Texas Hold’em. Solve custom postflop trees locally, explore combo-level strategy, equity and EV, and save your studies.">
+<meta property="og:url" content="https://tyrant-yun.github.io/riverline-releases/en/">
+<meta property="og:image" content="https://tyrant-yun.github.io/riverline-releases/media/guided-river.png">
+<meta property="og:image:alt" content="Riverline river study showing the action tree, strategy matrix, and individual combo details">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../media/riverline.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Riverline HU Solver", "url": "https://tyrant-yun.github.io/riverline-releases/", "inLanguage": ["zh-Hans", "en"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar wrap">
+<a class="brand" href="../"><img src="../media/riverline.svg" width="34" height="34" alt="">Riverline <span>HU Solver</span></a>
+<nav aria-label="Main navigation"><a href="#workflow">Workflow</a><a href="#guide">River guide</a><a href="#community">Discuss</a><a class="lang" href="../" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav>
+</header>
+<main id="main">
+<div class="wrap hero">
+<div class="hero-copy"><p class="eyebrow"><span aria-hidden="true"></span>Windows · Offline · HU NLHE</p><h1>Study one hand.<br>See every branch.</h1><p class="lead">Riverline HU Solver is an offline Windows workbench for heads-up no-limit Texas Hold’em. Solve your own board, ranges and bet tree, then follow the action to inspect combo-level strategy, equity and EV.</p>
+<div class="actions"><a class="button primary" href="#guide">Walk through a river solve <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/tyRant-yun/riverline-releases/releases">View release status</a></div>
+<p class="status">Windows x64 CPU candidate in testing. Public download not yet available.</p></div>
+<figure><img src="../media/guided-river.png" width="1280" height="720" alt="Riverline river study showing the action tree, strategy matrix, and individual combo details"><figcaption>Actual workbench · A hand-built river example, not strategy advice.</figcaption></figure>
+</div>
+<section class="wrap workflow" id="workflow"><h2>From a spot to a saved study</h2><div class="features"><article><p class="num">01</p><h3>Build the spot you want to study</h3><p>Set the board, ranges, effective stack and bet sizes by street. Run preflight before solving locally on your CPU.</p></article><article><p class="num">02</p><h3>Follow decisions down to the combo</h3><p>Open a bet, call or fold branch and see the active player’s mixed strategy. Drill into individual suits and distinguish reach or input weight from action frequency.</p></article><article><p class="num">03</p><h3>Save the study or start from practice</h3><p>Save and reopen the result. Play a virtual-chip heads-up hand and send a completed hand’s postflop decision to Study.</p></article></div></section>
+<section class="river" id="guide"><div class="wrap guide">
+<div><p class="section-label">01 / RIVER STUDY</p><h2>Solve one small river tree</h2><p>A hand-built example, not a presolved range chart. Try it if you already have a candidate build.</p><dl><div><dt>Board</dt><dd><code>2c 3d 7h 9s Jc</code></dd></div><div><dt>Pot / effective stack</dt><dd><code>2 bb / 10 bb</code></dd></div><div><dt>OOP · first to act</dt><dd><code>AcAd:100, QcQd:50</code></dd></div><div><dt>IP · last to act</dt><dd><code>KcKd:100</code></dd></div></dl></div>
+<div><ol><li>In the study templates, pick the small-range introductory river example, or enter the hand shown here manually.</li><li>Use one 50%-pot OOP river bet, with no IP lead and no raises. Run preflight, then solve.</li><li>Compare the two OOP holdings at the root, open the 1 bb bet branch to inspect IP’s response, then save the study.</li></ol><div class="text-links"><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/quick-start.md#english-quick-start">Full input guide</a><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/windows-installation.md">Windows setup &amp; troubleshooting</a></div></div>
+</div></section>
+<div class="wrap extras"><section><h2>Built for review, not live assistance</h2><p>Riverline focuses on individual heads-up postflop spots. It does not provide multiway analysis, a large presolved library or real-time assistance. Solve time and memory depend on the ranges, tree and accuracy target.</p></section><section id="community"><h2>Help improve Riverline</h2><p>Bug reports, documentation patches and reproducible feature proposals are welcome in the public repository. The workbench source is not currently public. We’ll evaluate broader open sourcing once the core product is complete or there is enough concrete interest in contributing. There is no promised date. Third-party license obligations are unchanged.</p><div class="text-links"><a href="https://github.com/tyRant-yun/riverline-releases/issues/new?template=collaboration.yml">Suggest a feature / collaborate</a><a href="https://github.com/tyRant-yun/riverline-releases/issues/new?template=bug.yml">Report a bug</a><a href="https://github.com/tyRant-yun/riverline-releases/compare">Submit a docs PR</a><a href="https://github.com/tyRant-yun/riverline-releases">Public release and docs repo</a></div></section></div>
+</main>
+<footer class="wrap footer"><strong>Riverline HU Solver</strong><span>Offline HU study · Virtual-chip practice</span></footer>
+</body>
+</html>

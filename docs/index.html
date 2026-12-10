@@ -3,36 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Riverline｜Windows 德州扑克单挑 Solver 与离线研究工具</title>
-<meta name="description" content="Riverline 是 Windows x64 上的 HU NLHE 德州扑克单挑研究工具。设置双方范围和翻后下注树，查看策略、权益、EV，保存并重开研究。">
+<title>Riverline HU Solver｜Windows 离线德州扑克单挑求解器</title>
+<meta name="description" content="Riverline HU Solver 是 Windows 离线德州扑克单挑研究工作台。设置公共牌、双方范围和行动树，本地解算，逐组合研究策略、权益和 EV，并保存复盘。">
 <link rel="canonical" href="https://tyrant-yun.github.io/riverline-releases/">
+<link rel="alternate" hreflang="zh-Hans" href="https://tyrant-yun.github.io/riverline-releases/">
+<link rel="alternate" hreflang="en" href="https://tyrant-yun.github.io/riverline-releases/en/">
+<link rel="alternate" hreflang="x-default" href="https://tyrant-yun.github.io/riverline-releases/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Riverline HU Solver">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:site_name" content="Riverline">
-<meta property="og:title" content="Riverline · 德州扑克单挑 Solver">
-<meta property="og:description" content="用一棵真实河牌树，第一次跑通本地 HU 策略研究。">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Riverline HU Solver｜Windows 离线德州扑克单挑求解器">
+<meta property="og:description" content="Riverline HU Solver 是 Windows 离线德州扑克单挑研究工作台。设置公共牌、双方范围和行动树，本地解算，逐组合研究策略、权益和 EV，并保存复盘。">
 <meta property="og:url" content="https://tyrant-yun.github.io/riverline-releases/">
-<meta property="og:image" content="https://raw.githubusercontent.com/tyRant-yun/riverline-releases/main/assets/riverline-guided-river.png">
-<meta property="og:image:alt" content="Riverline 河牌研究结果：行动树、策略矩阵和具体组合 EV">
+<meta property="og:image" content="https://tyrant-yun.github.io/riverline-releases/media/guided-river.png">
+<meta property="og:image:alt" content="Riverline 的河牌研究界面：行动树、策略矩阵和组合详情">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/riverline.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Riverline HU Solver", "url": "https://tyrant-yun.github.io/riverline-releases/", "inLanguage": ["zh-Hans", "en"]}</script>
 </head>
 <body>
-<main>
-<header>
-<p class="mark">RIVERLINE / HU NLHE</p>
-<h1>在本机解算和研究<wbr><span class="keep">德州扑克单挑</span></h1>
-<p class="lead">从一棵小河牌树开始：定义双方范围，加入一档下注，再沿行动线查看每手牌的策略频率和 EV。</p>
-<nav aria-label="快速导航"><a class="primary" href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/quick-start.md">开始第一份河牌研究</a><a href="https://github.com/tyRant-yun/riverline-releases/releases">查看下载状态</a><a lang="en" href="https://github.com/tyRant-yun/riverline-releases/blob/main/README.en.md">English guide</a></nav>
-<p class="status">Windows x64 · 本地 CPU · 公开下载尚未发布</p>
+<a class="skip" href="#main">跳到内容</a>
+<header class="bar wrap">
+<a class="brand" href="./"><img src="media/riverline.svg" width="34" height="34" alt="">Riverline <span>HU Solver</span></a>
+<nav aria-label="主导航"><a href="#workflow">工作流程</a><a href="#guide">河牌指南</a><a href="#community">参与讨论</a><a class="lang" href="en/" hreflang="en" lang="en">English</a></nav>
 </header>
-<figure><img src="https://raw.githubusercontent.com/tyRant-yun/riverline-releases/main/assets/riverline-guided-river.png" width="1280" height="720" alt="Riverline 河牌求解页面：左侧行动树、中间策略矩阵，右侧展示选中手牌的权益与行动 EV"><figcaption>合成河牌示例。比较 AA 和 QQ 的行动后，沿半池下注查看 IP 如何用 KK 应对。</figcaption></figure>
-<section aria-labelledby="examples"><h2 id="examples">Riverline 适合怎么用？</h2>
-<div class="cards">
-<article><h3>自定义翻后局面</h3><p>配置公共牌、范围、底池、有效后手和下注尺度；预检后在本机用 CPU 求解。</p></article>
-<article><h3>从矩阵查到具体手牌</h3><p>沿行动分支查看两方策略，区分范围权重、行动频率、权益和 EV，并保存研究。</p></article>
-<article><h3>用虚拟筹码练习</h3><p>完成一手 HU 练习，再把其中一个翻后局面带入研究。不需要第三方翻前范围。</p></article>
+<main id="main">
+<div class="wrap hero">
+<div class="hero-copy"><p class="eyebrow"><span aria-hidden="true"></span>Windows · 离线 · HU NLHE</p><h1>把一手牌，<br>一步步研究透。</h1><p class="lead">Riverline HU Solver 是一款 Windows 离线德州扑克单挑工作台。用自己的牌面、双方范围和下注树，在本机解算，再沿行动线看具体花色组合的策略、权益和 EV。</p>
+<div class="actions"><a class="button primary" href="#guide">看第一次河牌研究 <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/tyRant-yun/riverline-releases/releases">查看发布状态</a></div>
+<p class="status">Windows x64 CPU 候选正在验收，尚未公开下载。</p></div>
+<figure><img src="media/guided-river.png" width="1280" height="720" alt="Riverline 的河牌研究界面：行动树、策略矩阵和组合详情"><figcaption>真实界面 · 手工构造的河牌示例，不是策略推荐。</figcaption></figure>
+</div>
+<section class="wrap workflow" id="workflow"><h2>从局面输入，到保存复盘</h2><div class="features"><article><p class="num">01</p><h3>定义你要研究的局面</h3><p>设置公共牌、双方范围、有效后手和每街下注尺度。先用预检看树是否适合本机，再启动 CPU 解算。</p></article><article><p class="num">02</p><h3>沿行动线检查策略</h3><p>展开下注、跟注或弃牌分支，看当前行动方的混合策略。点开矩阵查看具体花色组合，不把范围权重当成行动频率。</p></article><article><p class="num">03</p><h3>保存结果，也从练习出发</h3><p>保存后可重新打开研究。用虚拟筹码完成一手 HU 练习，也可将其中一个翻后节点带入研究。</p></article></div></section>
+<section class="river" id="guide"><div class="wrap guide">
+<div><p class="section-label">01 / RIVER STUDY</p><h2>用三手牌跑通一棵河牌树</h2><p>手工编写的微型例子，方便复现；不需要预解算策略库。如果你已经拿到试用包，可以照着跑一遍。</p><dl><div><dt>公共牌</dt><dd><code>2c 3d 7h 9s Jc</code></dd></div><div><dt>根底池 / 有效后手</dt><dd><code>2 bb / 10 bb</code></dd></div><div><dt>OOP · 先行动</dt><dd><code>AcAd:100, QcQd:50</code></dd></div><div><dt>IP · 后行动</dt><dd><code>KcKd:100</code></dd></div></dl></div>
+<div><ol><li>在「研究模板」中选「入门 · 河牌小范围」，或按左侧参数手工输入。</li><li>河牌仅设 OOP 50% 底池下注、不设 IP 领打和加注。先预检，再求解。</li><li>比较根节点两手牌的行动，进入 1 bb 下注分支看 IP 的应对，最后保存研究。</li></ol><div class="text-links"><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/quick-start.md">完整输入说明</a><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/windows-installation.md">Windows 安装与排错</a></div></div>
 </div></section>
-<section><h2>安装、支持和范围</h2><p>首版面向 HU 单挑研究，不是多人桌分析器或实时对局辅助。Windows 候选仍在公开发布准备阶段，下载地址和校验值以 Releases 为准。</p><p><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/windows-installation.md">Windows 安装、数据与排错</a> · <a href="https://github.com/tyRant-yun/riverline-releases/issues/new/choose">报告问题</a> · <a href="https://github.com/tyRant-yun/riverline-releases">GitHub 发布仓</a></p></section>
+<div class="wrap extras"><section><h2>为复盘而做，不是实时辅助</h2><p>Riverline 专注独立的 HU 翻后局面，不提供多人桌分析或大规模预解算库，也不用于实时对局辅助。解算时长和内存随范围、下注树和精度要求变化。</p></section><section id="community"><h2>一起改进 Riverline</h2><p>欢迎在公开仓反馈问题、补充教程或提出可复现的功能需求。产品工作台源码目前不公开；产品主要功能开发完成，或积累了足够明确的协作与贡献意向后，我们会评估扩大开源范围。暂不承诺时间。第三方许可证义务不受影响。</p><div class="text-links"><a href="https://github.com/tyRant-yun/riverline-releases/issues/new?template=collaboration.yml">提功能建议 / 讨论协作</a><a href="https://github.com/tyRant-yun/riverline-releases/issues/new?template=bug.yml">报告故障</a><a href="https://github.com/tyRant-yun/riverline-releases/compare">提交文档 PR</a><a href="https://github.com/tyRant-yun/riverline-releases">公开发布与文档仓</a></div></section></div>
 </main>
-</body></html>
+<footer class="wrap footer"><strong>Riverline HU Solver</strong><span>本地 HU 研究 · 虚拟筹码练习</span></footer>
+</body>
+</html>

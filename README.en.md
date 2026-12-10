@@ -1,10 +1,10 @@
-# Riverline — Offline heads-up poker solver for Windows
+# Riverline HU Solver — Offline heads-up poker solver for Windows
 
 Riverline is a Windows x64 study workbench for **heads-up no-limit Texas Hold’em (HU NLHE)**. Build a postflop action tree, solve it locally on the CPU, inspect hand-level action frequencies, equity and EV, and save the result for later. A virtual-chip practice table lets you send the postflop action from a completed hand into a study.
 
 **Public download status:** no executable is available yet. Check [GitHub Releases](https://github.com/tyRant-yun/riverline-releases/releases) for a public build, its SHA-256 checksum and matching source instructions when it is ready.
 
-[Chinese README](README.md) · [First river study](docs/quick-start.md#english-quick-start) · [Report an issue](https://github.com/tyRant-yun/riverline-releases/issues/new/choose)
+[Official English site](https://tyrant-yun.github.io/riverline-releases/en/) · [Chinese README](README.md) · [First river study](docs/quick-start.md#english-quick-start) · [Report an issue](https://github.com/tyRant-yun/riverline-releases/issues/new/choose)
 
 ## Your first solve
 

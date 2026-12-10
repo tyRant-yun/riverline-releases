@@ -1,0 +1,24 @@
+name: "功能建议与协作 / Feature ideas & collaboration"
+description: "Suggest a feature, propose documentation, or discuss contribution scope."
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎直接在此公开仓提交文档、教程和网站的 PR。产品工作台源码目前不公开；如果你想参与产品开发，可先在此讨论范围。
+
+        Docs, tutorials, and website PRs are welcome in this public repository. The workbench source is not public; discuss product-code contribution scope here first.
+  - type: textarea
+    id: purpose
+    attributes:
+      label: "使用场景或协作目标 / Use case or collaboration goal"
+      description: "你希望解决什么问题？What problem would this address?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "拟议改动或贡献 / Proposed change or contribution"
+      description: "如果可能，请附一个合成示例和验收步骤。不要贴私有范围、牌谱、存档、完整日志或个人信息。 If possible, include a synthetic example and acceptance steps, but no private hands, ranges, saved data, full logs or personal information."
+    validations:
+      required: true
