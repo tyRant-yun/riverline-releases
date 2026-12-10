@@ -2,7 +2,7 @@
 
 Riverline 是一个本地 **HU NLHE（无限注德州扑克单挑）** 研究工作台。输入公共牌、双方范围和下注树，求解一个翻后局面，沿行动线查看每手牌的频率、权益和 EV。也能和基础电脑对手打虚拟筹码牌局，把结束手牌中的翻后节点送入研究。
 
-**下载状态：** Windows x64 的 CPU 首版候选正在验收；未公开二进制下载。公开时请从 [GitHub Releases](https://github.com/tyRant-yun/riverline-releases/releases) 获取 EXE、SHA-256 和对应源码说明，不要从来历不明的镜像下载。
+**下载状态：** 当前没有可公开下载的安装包。旧候选已归档。公开时请从 [GitHub Releases](https://github.com/tyRant-yun/riverline-releases/releases) 获取 EXE、SHA-256 和对应源码说明，不要从来历不明的镜像下载。
 
 [中文版官网](https://tyrant-yun.github.io/riverline-releases/) · [第一次解算](docs/quick-start.md) · [Windows 安装与排错](docs/windows-installation.md) · [English](README.en.md) · [报告问题](https://github.com/tyRant-yun/riverline-releases/issues/new/choose)
 
