@@ -28,6 +28,8 @@
 
 在根节点比较 AA 和 QQ 的行动，再沿 50% 底池下注切到 IP 查看 KK 的应对。不要把「范围权重」「行动频率」和「牌力」当成同一个百分比。最后「保存研究」；以后从「打开研究」重开。若尚有一手练习进行中，先结束整手牌，再进入研究。
 
+![入门河牌示例解算后的策略矩阵：AA 与 QQ 的行动频率、OOP 与 IP 的切换](../assets/riverline-guided-river.png)
+
 ## English quick start
 
 Open **Study** and enter board `2c 3d 7h 9s Jc`, pot **2 bb**, effective stack **10 bb**, OOP `AcAd:100, QcQd:50`, and IP `KcKd:100`. Use the standard engine, a single **50% pot OOP river bet**, no IP lead and no raises. Run preflight first, then solve. Compare the two OOP holdings at the root and open the IP response after the bet. Save the study to reopen it without solving again.
