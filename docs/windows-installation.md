@@ -1,7 +1,12 @@
 # Riverline Windows 安装
 
-[返回发布首页](../README.md) · [查看研究示例](quick-start.md)
+[返回官网](https://tyrant-yun.github.io/riverline-releases/) · [入门示例](quick-start.md) · [发布说明](https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.2)
 
-新版 Windows 工作台正在验收，暂不开放安装包。请以此仓库后续公告为准，不要使用旧候选。
+1. 下载 [Windows x64 ZIP](https://github.com/tyRant-yun/riverline-releases/releases/download/v0.1.0-preview.2/Riverline-v0.1.0-preview.2-Windows-x64.zip) 和[发布页](https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.2)上的 `SHA256.txt`。不要下载 GitHub 自动生成的 **Source code**。
+2. 在 PowerShell 运行 `Get-FileHash .\Riverline-v0.1.0-preview.2-Windows-x64.zip -Algorithm SHA256`，与 `SHA256.txt` 比对。不一致就不要运行。
+3. 完整解压后双击 `Riverline-Win64-ReleaseCandidate.exe`。这版为未签名预览，Windows 可能提示未知发布者。无需另装 Solver、Python 或 CUDA；已在 Windows 11 x64 断网验收。
+4. 在研究工作台点「打开研究 → 入门解库 · 翻牌到河牌」，直接浏览已解结果。要自己求解，可复制 `basic-ranges.txt` 里的两套原创教学范围。
 
-请以该公开预览版发布页的安装、兼容性和校验说明为准。
+## English setup
+
+Download the [Windows x64 ZIP](https://github.com/tyRant-yun/riverline-releases/releases/download/v0.1.0-preview.2/Riverline-v0.1.0-preview.2-Windows-x64.zip) and `SHA256.txt` from the [release page](https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.2). Check the ZIP with PowerShell's `Get-FileHash -Algorithm SHA256`, extract it, and run `Riverline-Win64-ReleaseCandidate.exe`. The workbench was tested offline on Windows 11 x64. This preview is unsigned; verify the source and hash before running. Use **Open Study** to open the bundled solved flop-to-river example.

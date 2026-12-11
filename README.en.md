@@ -2,7 +2,7 @@
 
 Riverline is a Windows x64 study workbench for **heads-up no-limit Texas Hold’em (HU NLHE)**. Build a postflop action tree, solve it locally on the CPU, inspect hand-level action frequencies, equity and EV, and save the result for later. A virtual-chip practice table lets you send the postflop action from a completed hand into a study.
 
-**Windows download:** Temporarily unavailable while the updated workbench is being verified.
+**Windows download:** [v0.1.0-preview.2 ZIP](https://github.com/tyRant-yun/riverline-releases/releases/download/v0.1.0-preview.2/Riverline-v0.1.0-preview.2-Windows-x64.zip) · [Release notes and SHA-256](https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.2). Windows 11 x64 · Unsigned. Extract before running. Includes a quick start, two sample ranges, and a built-in solved study.
 
 [Official English site](https://tyrant-yun.github.io/riverline-releases/en/) · [Chinese README](README.md) · [First river study](docs/quick-start.md#english-quick-start) · [Report an issue](https://github.com/tyRant-yun/riverline-releases/issues/new/choose)
 
