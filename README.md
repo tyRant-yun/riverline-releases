@@ -2,7 +2,7 @@
 
 Riverline 是一个本地 **HU NLHE（无限注德州扑克单挑）** 研究工作台。输入公共牌、双方范围和下注树，求解一个翻后局面，沿行动线查看每手牌的频率、权益和 EV。也能和基础电脑对手打虚拟筹码牌局，把结束手牌中的翻后节点送入研究。
 
-**公开预览：** [下载 v0.1.0-preview.1](https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.1)。在 Windows 11 x64 验收；EXE 未签名，发布页附 SHA-256。
+**Windows 下载：** 新工作台正在验收，暂不开放下载。
 
 [中文版官网](https://tyrant-yun.github.io/riverline-releases/) · [第一次解算](docs/quick-start.md) · [Windows 安装与排错](docs/windows-installation.md) · [English](README.en.md) · [报告问题](https://github.com/tyRant-yun/riverline-releases/issues/new/choose)
 
@@ -10,7 +10,7 @@ Riverline 是一个本地 **HU NLHE（无限注德州扑克单挑）** 研究工
 
 ## 这个仓库负责什么
 
-- **下载和反馈**：[公开预览与校验文件](https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.1) · [报告问题](https://github.com/tyRant-yun/riverline-releases/issues/new/choose)
+- **下载和反馈**：[发布记录](https://github.com/tyRant-yun/riverline-releases/releases) · [报告问题](https://github.com/tyRant-yun/riverline-releases/issues/new/choose)
 - **从示例开始**：[快速上手](docs/quick-start.md) · [安装与排错](docs/windows-installation.md)
 - **研究和复现**：[Riverline Solver](https://github.com/tyRant-yun/riverline-solver) 提供独立求解内核源码与实验基准。它不是这个 Windows 工作台的源码仓。
 - **历史版本**：[历史 RC3 说明](archive/rc3/windows-installation.md)仅供查阅，不用于当前安装。
