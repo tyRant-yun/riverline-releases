@@ -15,6 +15,8 @@ Riverline 是一个本地 **HU NLHE（无限注德州扑克单挑）** 研究工
 - **研究和复现**：[Riverline Solver](https://github.com/tyRant-yun/riverline-solver) 提供独立求解内核源码与实验基准。它不是这个 Windows 工作台的源码仓。
 - **历史版本**：[历史 RC3 说明](archive/rc3/windows-installation.md)仅供查阅，不用于当前安装。
 
+GitHub 自动生成的 **Source code (zip / tar.gz)** 只是这个发布仓在版本标签上的网页、文档和示例快照；不是 Windows 安装包，也不含工作台或求解器源码。
+
 ## 三分钟跑通一份研究
 
 1. 打开 Riverline，进入「研究 → 研究模板 → 入门 · 河牌小范围」。这是原创示例，不需要翻前范围表。
