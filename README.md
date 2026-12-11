@@ -8,6 +8,13 @@ Riverline 是一个本地 **HU NLHE（无限注德州扑克单挑）** 研究工
 
 ![Riverline HU 河牌求解示例：左侧为行动树，中间为策略矩阵，右侧为选中组合的权益和行动 EV](assets/riverline-guided-river.png)
 
+## 这个仓库负责什么
+
+- **下载和反馈**：[公开预览与校验文件](https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.1) · [报告问题](https://github.com/tyRant-yun/riverline-releases/issues/new/choose)
+- **从示例开始**：[快速上手](docs/quick-start.md) · [安装与排错](docs/windows-installation.md)
+- **研究和复现**：[Riverline Solver](https://github.com/tyRant-yun/riverline-solver) 提供独立求解内核源码与实验基准。它不是这个 Windows 工作台的源码仓。
+- **历史版本**：[历史 RC3 说明](archive/rc3/windows-installation.md)仅供查阅，不用于当前安装。
+
 ## 三分钟跑通一份研究
 
 1. 打开 Riverline，进入「研究 → 研究模板 → 入门 · 河牌小范围」。这是原创示例，不需要翻前范围表。
@@ -20,7 +27,7 @@ Riverline 是一个本地 **HU NLHE（无限注德州扑克单挑）** 研究工
 
 | 想解决的问题 | 从哪里开始 |
 | --- | --- |
-| 看不同下注尺度对河牌决策的影响 | 在「行动树与计算」改 OOP / IP 下注和加注；预检提示当前模型的内存需求。 |
+| 看不同下注尺度对河牌决策的影响 | 在「行动树与计算」改 OOP / IP 下注和加注；预检输入，求解启动时再检查资源预算。 |
 | 找混合策略来自哪几手牌 | 点击矩阵中的牌型，在「组合」看具体花色组合；输入权重并不等于行动频率。 |
 | 比较权益和 EV | 「详情」看双方范围权益；点击行动分支后，核对当前行动方与对应的行动 EV。 |
 | 把一手练习转成可重复分析的局面 | 用虚拟筹码完成整手 HU 练习，在手牌记录选择翻后行动，再点「送入研究」。 |
