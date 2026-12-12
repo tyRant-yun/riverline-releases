@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Riverline HU Solver | Offline Heads-Up Texas Hold’em Study for Windows</title>
-<meta name="description" content="Riverline HU Solver is an offline Windows workbench for heads-up no-limit Texas Hold’em. Solve custom postflop trees locally, explore combo-level strategy, equity and EV, and save your studies.">
+<meta name="description" content="Review heads-up Texas Hold’em postflop hands offline on Windows. Open a solved study, compare strategy, equity and EV by combo, or run your own CPU solve with Riverline HU Solver.">
 <link rel="canonical" href="https://tyrant-yun.github.io/riverline-releases/en/">
 <link rel="alternate" hreflang="zh-Hans" href="https://tyrant-yun.github.io/riverline-releases/">
 <link rel="alternate" hreflang="en" href="https://tyrant-yun.github.io/riverline-releases/en/">
@@ -14,43 +14,76 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:title" content="Riverline HU Solver | Offline Heads-Up Texas Hold’em Study for Windows">
-<meta property="og:description" content="Riverline HU Solver is an offline Windows workbench for heads-up no-limit Texas Hold’em. Solve custom postflop trees locally, explore combo-level strategy, equity and EV, and save your studies.">
+<meta property="og:description" content="Review heads-up Texas Hold’em postflop hands offline on Windows. Open a solved study, compare strategy, equity and EV by combo, or run your own CPU solve with Riverline HU Solver.">
 <meta property="og:url" content="https://tyrant-yun.github.io/riverline-releases/en/">
-<meta property="og:image" content="https://tyrant-yun.github.io/riverline-releases/media/hu-workbench-preview-2.png">
-<meta property="og:image:alt" content="Riverline HU workbench showing the action tree, strategy matrix and combo inspector">
+<meta property="og:image" content="https://tyrant-yun.github.io/riverline-releases/media/river-workbench-next.png">
+<meta property="og:image:alt" content="Upcoming Riverline HU workbench with an action tree, strategy matrix and combo details">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://tyrant-yun.github.io/riverline-releases/media/hu-workbench-preview-2.png">
+<meta name="twitter:image" content="https://tyrant-yun.github.io/riverline-releases/media/river-workbench-next.png">
 <link rel="icon" href="../media/riverline.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Riverline HU Solver", "url": "https://tyrant-yun.github.io/riverline-releases/", "inLanguage": ["zh-Hans", "en"]}</script>
+<script defer src="../site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Riverline HU Solver","url":"https://tyrant-yun.github.io/riverline-releases/","inLanguage":["zh-Hans","en"]}</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="bar wrap">
-<a class="brand" href="../"><img src="../media/riverline.svg" width="34" height="34" alt="">Riverline <span>HU Solver</span></a>
-<nav aria-label="Main navigation"><a href="#workflow">Workflow</a><a href="#guide">River guide</a><a href="#community">Discuss</a><a class="lang" href="../" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav>
-</header>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="shell bar"><a class="brand" href="#main" aria-label="Riverline"><img src="../media/riverline.svg" alt="" width="28" height="28">Riverline</a>
+<nav aria-label="Main navigation">
+<a href="#workflow">Walkthrough</a>
+<a href="#guide">Get started</a>
+<a href="#solver">Solver</a>
+</nav>
+<div class="tools">
+<a class="lang" href="../index.html" lang="zh-Hans" hreflang="zh-Hans"><svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2 12h20"/></svg>中文</a>
+<a class="quiet" href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/windows-installation.md#english-setup">Setup guide<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a>
+</div></div></header>
 <main id="main">
-<section class="hero" aria-labelledby="product-name">
-<div class="wrap hero-copy">
-<p class="eyebrow">Offline Windows workbench · HU NLHE</p>
-<h1 id="product-name">Riverline <span>HU Solver</span></h1>
-<p class="tagline">Study a hand, branch by branch.</p>
-<p class="lead">Study heads-up no-limit Hold’em on your PC. Set the board, ranges and betting tree, then inspect combo-level strategy, equity and EV.</p>
-<a class="button primary" href="https://github.com/tyRant-yun/riverline-releases/releases/download/v0.1.0-preview.2/Riverline-v0.1.0-preview.2-Windows-x64.zip">Download Windows x64 ZIP</a>
-<p class="status">v0.1.0 Preview 2 · Windows 11 x64 · Unsigned · <a href="https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.2">Release notes and SHA-256</a></p><p class="status">Extract before running. Includes a quick start, two sample ranges, and a built-in solved study.</p>
+<section class="hero shell" aria-labelledby="hero-title">
+<div class="intro">
+<p class="kicker"><span class="dot" aria-hidden="true"></span> RIVERLINE <span>/</span> HU SOLVER</p>
+<h1 id="hero-title">Study a hand.<br>See every move<em>.</em></h1>
+<p class="lead">An offline solver for heads-up no-limit Hold’em. Follow a postflop line and compare strategy, equity and expected value for each hand.</p>
+<div class="actions"><a class="download" href="https://github.com/tyRant-yun/riverline-releases/releases/download/v0.1.0-preview.2/Riverline-v0.1.0-preview.2-Windows-x64.zip"><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 2.8 8 1.7V9H0ZM9.5 1.5 20 0v9H9.5ZM0 10.5h8v7.8l-8-1ZM9.5 10.5H20V20l-10.5-1.5Z"/></svg>Windows download</a><a class="tour-link" href="#workflow">See example<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a></div>
+<p class="status">Windows 11 x64 <b>·</b> ZIP <b>·</b> <a href="https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.2">Unsigned Preview 2</a></p>
 </div>
-<figure class="wrap hero-media"><img src="../media/hu-workbench-preview-2.png" width="1280" height="720" fetchpriority="high" decoding="async" alt="Riverline HU workbench showing the action tree, strategy matrix and combo inspector"><figcaption>Updated HU workbench · turn example</figcaption></figure>
+<div class="art"><img src="../media/aces.svg" width="720" height="570" alt="Illustration: ace of clubs and ace of diamonds" fetchpriority="high"></div>
 </section>
-<section class="wrap workflow" id="workflow"><h2>From a spot to a saved study</h2><div class="features"><article><p class="num">01</p><h3>Build the spot you want to study</h3><p>Set the board, ranges, effective stack and bet sizes by street. Run preflight before solving locally on your CPU.</p></article><article><p class="num">02</p><h3>Follow decisions down to the combo</h3><p>Open a bet, call or fold branch and see the active player’s mixed strategy. Drill into individual suits and distinguish reach or input weight from action frequency.</p></article><article><p class="num">03</p><h3>Save the study or start from practice</h3><p>Save and reopen the result. Play a virtual-chip heads-up hand and send a completed hand’s postflop decision to Study.</p></article></div></section>
-<section class="river" id="guide"><div class="wrap guide">
-<div><p class="section-label">RIVER STUDY</p><h2>A river tree with three combos</h2><p>A hand-built example, not a presolved range chart. To see a solved result first, open the bundled introductory flop-to-river study.</p><dl><div><dt>Board</dt><dd><code>2c 3d 7h 9s Jc</code></dd></div><div><dt>Pot / effective stack</dt><dd><code>2 bb / 10 bb</code></dd></div><div><dt>OOP · first to act</dt><dd><code>AcAd:100, QcQd:50</code></dd></div><div><dt>IP · last to act</dt><dd><code>KcKd:100</code></dd></div></dl></div>
-<div><ol><li>In the study templates, pick the small-range introductory river example, or enter the hand shown here manually.</li><li>Use one 50%-pot OOP river bet, with no IP lead and no raises. Run preflight, then solve.</li><li>Compare the two OOP holdings at the root, open the 1 bb bet branch to inspect IP’s response, then save the study.</li></ol><div class="text-links"><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/quick-start.md#english-quick-start">Full input guide</a><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/windows-installation.md">Windows setup &amp; troubleshooting</a></div></div>
-</div></section>
-<div class="wrap extras"><section><h2>Built for review, not live assistance</h2><p>Riverline focuses on individual heads-up postflop spots. It does not provide multiway analysis, a large presolved library or real-time assistance. Solve time and memory depend on the ranges, tree and accuracy target.</p></section><section id="community"><h2>Help improve Riverline</h2><p>Bug reports, documentation patches and reproducible feature proposals are welcome in the public repository. The workbench source is not currently public. We’ll evaluate broader open sourcing once the core product is complete or there is enough concrete interest in contributing. There is no promised date. Third-party license obligations are unchanged.</p><div class="text-links"><a href="https://github.com/tyRant-yun/riverline-releases/issues/new?template=collaboration.yml">Suggest a feature / collaborate</a><a href="https://github.com/tyRant-yun/riverline-releases/issues/new?template=bug.yml">Report a bug</a><a href="https://github.com/tyRant-yun/riverline-releases/compare">Submit a docs PR</a><a href="https://github.com/tyRant-yun/riverline-releases">Public release and docs repo</a></div></section></div>
+<section id="workflow" class="demo">
+<div class="shell">
+<div class="demo-title"><div><p class="kicker"><span class="dot" aria-hidden="true"></span> WORKBENCH TOUR · NEW UI PREVIEW</p>
+<h2>Pocket aces. Check or bet?</h2></div>
+<div class="board" aria-label="Board"><span>2<i>♣</i></span><span>3<i>♦</i></span><span>7<i>♥</i></span><span>9<i>♠</i></span><span>J<i>♣</i></span></div></div>
+<div class="tour">
+<figure data-media data-zoom="0">
+<div class="screen" id="study-frame"><img width="1280" height="720" src="../media/river-workbench-next.png" alt="Upcoming interface, river template: actions on the left, AA in the middle and EV for checking and betting on the right"><div class="locator" aria-hidden="true"></div></div>
+<figcaption><span id="caption" aria-live="polite">Left · OOP actions</span><a href="../media/river-workbench-next.png" id="full">View full image<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a></figcaption>
+</figure>
+<div class="steps" role="group" aria-label="Explore this hand">
+<article><h3><button type="button" aria-pressed="true" aria-controls="study-frame" data-label="Left · OOP actions"><span>01</span>Find the decision</button></h3><p>In the left pane, OOP acts first. The player can check or bet 1 bb into a 2 bb pot.</p></article>
+<article><h3><button type="button" aria-pressed="false" aria-controls="study-frame" data-label="Middle · Strategy grid"><span>02</span>Pick a hand</button></h3><p>Select AA in the grid. The highlighted combo on the right, AdAc, means A♦ A♣.</p></article>
+<article><h3><button type="button" aria-pressed="false" aria-controls="study-frame" data-label="Right · Action EV"><span>03</span>Compare action EV</button></h3><p>Read the Action EV column on the right: 2.00 bb for a check, 2.67 bb for a bet. These are expected values for this example, not win rates.</p></article>
+</div>
+</div>
+<p class="note">The screenshot shows the small-range river template in the upcoming interface. The Preview 2 download still uses the previous layout. <a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/quick-start.md#english-quick-start">Reproduce this example<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a></p>
+</div>
+</section>
+<section id="guide" class="shell guide">
+<div><p class="kicker"><span class="dot" aria-hidden="true"></span> GET STARTED</p><h2>Your first study<br>is already solved.</h2>
+<p class="support">The ZIP includes a solved flop-to-river study, two example ranges and a quick-start guide.</p>
+<a class="download" href="https://github.com/tyRant-yun/riverline-releases/releases/download/v0.1.0-preview.2/Riverline-v0.1.0-preview.2-Windows-x64.zip"><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M0 2.8 8 1.7V9H0ZM9.5 1.5 20 0v9H9.5ZM0 10.5h8v7.8l-8-1ZM9.5 10.5H20V20l-10.5-1.5Z"/></svg>Windows download</a>
+<p class="status"><a href="https://github.com/tyRant-yun/riverline-releases/blob/main/docs/windows-installation.md#english-setup">Windows setup and troubleshooting<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a></p></div>
+<ol>
+<li><h3>Check and extract the ZIP</h3><p>Compare the file hash with <a href="https://github.com/tyRant-yun/riverline-releases/releases/tag/v0.1.0-preview.2">SHA256.txt on the release page</a>; extract the whole ZIP, then run <code>Riverline-Win64-ReleaseCandidate.exe</code>. No Python or CUDA installation needed.</p></li>
+<li><h3>Open the included study</h3><p>Choose 打开研究 → 入门解库 · 翻牌到河牌 (Open study → Intro: Flop to river). Select a decision on the left, then a hand in the grid to see action EV.</p></li>
+<li><h3>Run your own solve</h3><p>Set the board, ranges, stack and bet sizes by street. Run preflight, solve locally on your CPU, then save the study to reopen it later.</p></li>
+</ol></section>
+<section id="solver" class="shell info">
+<div><h2>Solver and workbench</h2><p>The Riverline Solver repository contains the engine source and benchmarks. The Windows workbench is distributed separately; its interface source is not public.</p><a href="https://github.com/tyRant-yun/riverline-solver">Explore the solver and benchmarks<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a></div>
+<div id="community"><h2>For review, not live assistance</h2><p>Study heads-up postflop decisions, not multiway pots. You can also finish a play-chip hand and send a postflop decision to Study.</p><a href="https://github.com/tyRant-yun/riverline-releases/issues/new?template=bug.yml">Report a bug<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a><a href="https://github.com/tyRant-yun/riverline-releases/issues/new?template=collaboration.yml">Contribute<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a></div>
+</section>
 </main>
-<footer class="wrap footer"><strong>Riverline HU Solver</strong><a href="https://github.com/tyRant-yun/riverline-releases">Release and docs repository</a></footer>
+<footer class="shell"><a class="brand" href="#main" aria-label="Riverline"><img src="../media/riverline.svg" alt="" width="28" height="28">Riverline</a><a href="https://github.com/tyRant-yun/riverline-releases">Releases &amp; docs<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a><a href="https://github.com/tyRant-yun/riverline-releases/compare">Propose a docs edit<svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></a></footer>
 </body>
 </html>
